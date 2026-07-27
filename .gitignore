@@ -1,0 +1,12 @@
+# KiTTY's plaintext debug dump — never commit this
+kitty.password
+
+# Recovered output files (contain plaintext passwords)
+*.txt
+kitty-passwords*.txt
+
+# Registry backups (contain your sessions)
+*.reg
+
+# Temp working folders left behind if interrupted
+kitty_pwrec_*/
